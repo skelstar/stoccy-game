@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Stoccy (prototype)</title>
+  <meta name="claude:search" content="A clickable prototype of a kid-friendly stock market game with 20 fictional companies. Browse a live simulated market, buy and sell shares, read news explaining price moves, compare returns on a friends league leaderboard and take short lessons. Dark trading-platform look with game touches like XP, achievements and daily challenges.">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="#home" data-nav="home"><span class="brand-mark">📈</span><span>Stoccy</span></a>
+      <nav class="nav side-nav" aria-label="Main">
+        <button data-nav="home"><span>🏠</span>Home</button>
+        <button data-nav="market"><span>📊</span>Market</button>
+        <button data-nav="portfolio"><span>💼</span>Portfolio</button>
+        <button data-nav="leagues"><span>🏆</span>Leagues</button>
+        <button data-nav="learn"><span>🎓</span>Learn</button>
+      </nav>
+      <div class="side-card">
+        <b>🎓 Market Academy</b>
+        <p>Learn why prices move in 2-minute lessons.</p>
+        <button class="btn tiny primary" data-nav="learn">Start a lesson</button>
+      </div>
+      <div class="proto-note">Prototype · mock data · no backend</div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <a class="brand mobile-only" href="#home" data-nav="home"><span class="brand-mark">📈</span><span>Stoccy</span></a>
+        <div class="mkt-status"><span id="mkt"></span><span class="countdown muted" id="countdown"></span></div>
+        <div class="spacer"></div>
+        <div class="xp" id="xp"></div>
+        <button class="avatar-btn" data-toast="👤 Profile &amp; settings (not built yet)" aria-label="Profile">🚀</button>
+      </header>
+      <main id="view"></main>
+    </div>
+
+    <nav class="nav tabbar" aria-label="Main">
+      <button data-nav="home"><span>🏠</span>Home</button>
+      <button data-nav="market"><span>📊</span>Market</button>
+      <button data-nav="portfolio"><span>💼</span>Portfolio</button>
+      <button data-nav="leagues"><span>🏆</span>Leagues</button>
+      <button data-nav="learn"><span>🎓</span>Learn</button>
+    </nav>
+  </div>
+
+  <div id="scrim"></div>
+  <aside id="drawer" aria-label="Company details"></aside>
+  <div id="modal" role="dialog" aria-modal="true"></div>
+  <div id="popover" role="tooltip"></div>
+  <div id="toasts" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
