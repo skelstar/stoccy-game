@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio · Stoccy mockup</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">📈</span><span>Stoccy</span></a>
+      <nav class="side-nav">
+        <a href="index.html" class=""><span>🏠</span>Home</a>
+        <a href="market.html" class=""><span>📊</span>Market</a>
+        <a href="portfolio.html" class="active"><span>💼</span>Portfolio</a>
+        <a href="leagues.html" class=""><span>🏆</span>Leagues</a>
+        <a href="learn.html" class=""><span>🎓</span>Learn</a>
+      </nav>
+      <div class="side-card">
+        <b>🎓 Market Academy</b>
+        <p>Learn why prices move in 2-minute lessons.</p>
+        <a class="btn tiny primary" href="lesson.html">Start a lesson</a>
+      </div>
+      <div class="proto-note">Static mockup · sample data</div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <a class="brand mobile-only" href="index.html"><span class="brand-mark">📈</span><span>Stoccy</span></a>
+        <div class="mkt-status"><span class="mkt"><span class="dot"></span><b>Market open</b><span class="muted">Day 9 · 13:30</span></span><span class="countdown muted">Next price update at 14:00</span></div>
+        <div class="spacer"></div>
+        <div class="xp"><span class="lv">Lv 3</span><span class="xp-text"><b>Trader</b><span class="xpbar"><i style="width:27%"></i></span></span></div>
+        <span class="avatar-btn" title="Profile">🚀</span>
+      </header>
+      <main class="view">
+
+        <div class="page-head">
+          <div><h1>My Portfolio</h1><p class="muted">Your forever portfolio. It never resets.</p></div>
+          <div class="seg"><a class="on" href="#">💼 My Portfolio</a><a class="" href="leagues.html">🏆 League</a></div>
+        </div>
+        <div class="stats">
+          <div class="card stat"><span class="label">Total value</span><b class="num">$10,175.60</b></div>
+          <div class="card stat"><span class="label"><a class="term" href="learn.html#g-cash" title="Money not yet invested in shares. You need cash to buy.">Cash</a></span><b class="num">$2,038.05</b></div>
+          <div class="card stat"><span class="label">Invested in <a class="term" href="learn.html#g-share" title="A tiny piece of a company. Own a share and you own a bit of the company.">shares</a></span><b class="num">$8,137.55</b></div>
+          <div class="card stat"><span class="label"><a class="term" href="learn.html#g-profit" title="Money left over after costs. Buy at $10, sell at $13: $3 profit.">Profit</a> / <a class="term" href="learn.html#g-loss" title="Selling for less than you paid. Buy at $10, sell at $8: $2 loss.">loss</a> since start</span><b class="num up">+$175.60 <small>+1.76%</small></b></div>
+        </div>
+        <div class="grid two">
+          <section class="card"><div class="card-head"><h3>Value this season</h3><span class="muted small">Dashed line = $10,000 start</span></div>
+            <div class="chart"><svg viewBox="0 0 600 220" preserveAspectRatio="none"><defs><linearGradient id="c568353440" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2ee59d" stop-opacity=".28"/><stop offset="1" stop-color="#2ee59d" stop-opacity="0"/></linearGradient></defs><line x1="0" x2="600" y1="166.0" y2="166.0" class="baseline" vector-effect="non-scaling-stroke"/><path d="M0.0 166.0L4.2 182.7L8.3 175.4L12.5 178.7L16.7 167.5L20.8 161.3L25.0 149.5L29.2 164.5L33.3 148.4L37.5 148.1L41.7 135.6L45.8 138.3L50.0 124.0L54.2 112.6L58.3 103.6L62.5 87.4L66.7 73.1L70.8 85.2L75.0 76.3L79.2 89.8L83.3 104.4L87.5 86.7L91.7 68.5L95.8 86.0L100.0 102.5L104.2 111.6L108.3 94.2L112.5 79.5L116.7 61.2L120.8 69.9L125.0 81.8L129.2 100.1L133.3 101.1L137.5 98.6L141.7 112.5L145.8 119.2L150.0 119.7L154.2 130.1L158.3 147.1L162.5 164.3L166.7 179.5L170.8 174.5L175.0 175.5L179.2 163.7L183.3 154.9L187.5 154.3L191.7 146.4L195.8 150.5L200.0 146.0L204.2 128.0L208.3 117.4L212.5 99.2L216.7 90.8L220.8 86.5L225.0 74.4L229.2 87.2L233.3 104.1L237.5 95.1L241.7 89.1L245.8 91.6L250.0 89.7L254.2 93.9L258.3 94.0L262.5 108.6L266.7 125.3L270.8 141.4L275.0 146.8L279.2 152.6L283.3 163.8L287.5 158.3L291.7 172.4L295.8 189.1L300.0 207.5L304.2 194.9L308.3 181.0L312.5 197.9L316.7 187.7L320.8 194.3L325.0 197.8L329.2 182.4L333.3 171.1L337.5 189.3L341.7 170.7L345.8 181.6L350.0 176.1L354.2 178.6L358.3 196.0L362.5 208.0L366.7 198.4L370.8 188.7L375.0 197.9L379.2 184.4L383.3 172.5L387.5 179.2L391.7 180.5L395.8 187.9L400.0 196.9L404.2 182.5L408.3 168.5L412.5 161.5L416.7 161.4L420.8 147.3L425.0 134.9L429.2 122.6L433.3 112.3L437.5 93.8L441.7 86.1L445.8 94.4L450.0 85.9L454.2 92.6L458.3 78.1L462.5 91.2L466.7 77.5L470.8 71.0L475.0 58.2L479.2 59.3L483.3 47.3L487.5 33.9L491.7 52.2L495.8 62.8L500.0 74.7L504.2 93.4L508.3 90.2L512.5 77.7L516.7 72.5L520.8 58.2L525.0 43.4L529.2 30.6L533.3 42.2L537.5 39.5L541.7 40.9L545.8 45.3L550.0 43.6L554.2 33.3L558.3 32.4L562.5 36.9L566.7 36.7L570.8 46.8L575.0 38.4L579.2 27.2L583.3 35.3L587.5 45.0L591.7 40.2L595.8 37.9L600.0 20.0L600 220L0 220Z" fill="url(#c568353440)"/><path d="M0.0 166.0L4.2 182.7L8.3 175.4L12.5 178.7L16.7 167.5L20.8 161.3L25.0 149.5L29.2 164.5L33.3 148.4L37.5 148.1L41.7 135.6L45.8 138.3L50.0 124.0L54.2 112.6L58.3 103.6L62.5 87.4L66.7 73.1L70.8 85.2L75.0 76.3L79.2 89.8L83.3 104.4L87.5 86.7L91.7 68.5L95.8 86.0L100.0 102.5L104.2 111.6L108.3 94.2L112.5 79.5L116.7 61.2L120.8 69.9L125.0 81.8L129.2 100.1L133.3 101.1L137.5 98.6L141.7 112.5L145.8 119.2L150.0 119.7L154.2 130.1L158.3 147.1L162.5 164.3L166.7 179.5L170.8 174.5L175.0 175.5L179.2 163.7L183.3 154.9L187.5 154.3L191.7 146.4L195.8 150.5L200.0 146.0L204.2 128.0L208.3 117.4L212.5 99.2L216.7 90.8L220.8 86.5L225.0 74.4L229.2 87.2L233.3 104.1L237.5 95.1L241.7 89.1L245.8 91.6L250.0 89.7L254.2 93.9L258.3 94.0L262.5 108.6L266.7 125.3L270.8 141.4L275.0 146.8L279.2 152.6L283.3 163.8L287.5 158.3L291.7 172.4L295.8 189.1L300.0 207.5L304.2 194.9L308.3 181.0L312.5 197.9L316.7 187.7L320.8 194.3L325.0 197.8L329.2 182.4L333.3 171.1L337.5 189.3L341.7 170.7L345.8 181.6L350.0 176.1L354.2 178.6L358.3 196.0L362.5 208.0L366.7 198.4L370.8 188.7L375.0 197.9L379.2 184.4L383.3 172.5L387.5 179.2L391.7 180.5L395.8 187.9L400.0 196.9L404.2 182.5L408.3 168.5L412.5 161.5L416.7 161.4L420.8 147.3L425.0 134.9L429.2 122.6L433.3 112.3L437.5 93.8L441.7 86.1L445.8 94.4L450.0 85.9L454.2 92.6L458.3 78.1L462.5 91.2L466.7 77.5L470.8 71.0L475.0 58.2L479.2 59.3L483.3 47.3L487.5 33.9L491.7 52.2L495.8 62.8L500.0 74.7L504.2 93.4L508.3 90.2L512.5 77.7L516.7 72.5L520.8 58.2L525.0 43.4L529.2 30.6L533.3 42.2L537.5 39.5L541.7 40.9L545.8 45.3L550.0 43.6L554.2 33.3L558.3 32.4L562.5 36.9L566.7 36.7L570.8 46.8L575.0 38.4L579.2 27.2L583.3 35.3L587.5 45.0L591.7 40.2L595.8 37.9L600.0 20.0" fill="none" stroke="#2ee59d" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg><div class="chart-axis"><span>Day 1 · 9:00</span><span>Day 9 · 13:30</span></div></div>
+          </section>
+          <section class="card"><div class="card-head"><h3>Where your money is</h3><a class="term" href="learn.html#g-diversification" title="Not putting all your eggs in one basket, so one bad day won't sink everything.">Why it matters</a></div>
+            <div class="alloc"><span style="flex:33;background:#818cf8"></span><span style="flex:19;background:#60a5fa"></span><span style="flex:14;background:#34d399"></span><span style="flex:14;background:#fbbf24"></span><span style="flex:20;background:var(--line)"></span></div>
+            <div class="alloc-legend"><div><i style="background:#818cf8"></i>🕹️ Gaming & Tech<span class="num">33%</span></div><div><i style="background:#60a5fa"></i>🏭 Industry<span class="num">19%</span></div><div><i style="background:#34d399"></i>🏅 Sport & Lifestyle<span class="num">14%</span></div><div><i style="background:#fbbf24"></i>🛍️ Retail & Food<span class="num">14%</span></div><div><i style="background:var(--line)"></i>💵 Cash<span class="num">20%</span></div></div>
+            <p class="tip">👍 Nicely spread across 4 sectors.</p>
+          </section>
+        </div>
+        <section class="card flush">
+          <div class="card-head pad"><h3>Holdings</h3><span class="muted small">Tap one to trade</span></div>
+          <div class="hhead small muted"><span></span><span>Company</span><span class="r hide-sm"><a class="term" href="learn.html#g-avg-cost" title="The average price you paid for each share you own.">Avg cost</a></span><span class="r hide-sm">Price</span><span class="r">Value</span><span class="r">Gain</span></div>
+          <a class="hrow" href="company.html"><span class="logo sm" style="--c:#6366f1">🎮</span><span class="hname"><b>PixelForge</b><small>PIXL · 40 shares</small></span><span class="num r hide-sm">$54.85</span><span class="num r hide-sm">$55.27</span><span class="num r"><b>$2,210.80</b></span><span class="num r up">+$16.80<small>+0.77%</small></span></a>
+          <a class="hrow" href="company.html"><span class="logo sm" style="--c:#84cc16">🌱</span><span class="hname"><b>GreenGrid</b><small>GRID · 60 shares</small></span><span class="num r hide-sm">$30.54</span><span class="num r hide-sm">$32.77</span><span class="num r"><b>$1,966.20</b></span><span class="num r up">+$133.80<small>+7.30%</small></span></a>
+          <a class="hrow" href="company.html"><span class="logo sm" style="--c:#f59e0b">🐶</span><span class="hname"><b>PetPlanet</b><small>PETS · 50 shares</small></span><span class="num r hide-sm">$28.53</span><span class="num r hide-sm">$29.30</span><span class="num r"><b>$1,465.00</b></span><span class="num r up">+$38.50<small>+2.70%</small></span></a>
+          <a class="hrow" href="company.html"><span class="logo sm" style="--c:#0ea5e9">🛒</span><span class="hname"><b>MegaMart</b><small>MEGA · 30 shares</small></span><span class="num r hide-sm">$45.67</span><span class="num r hide-sm">$46.12</span><span class="num r"><b>$1,383.60</b></span><span class="num r up">+$13.50<small>+0.99%</small></span></a>
+          <a class="hrow" href="company.html"><span class="logo sm" style="--c:#38bdf8">☁️</span><span class="hname"><b>CloudNine</b><small>CLD9 · 15 shares</small></span><span class="num r hide-sm">$74.81</span><span class="num r hide-sm">$74.13</span><span class="num r"><b>$1,111.95</b></span><span class="num r down">−$10.20<small>−0.91%</small></span></a>
+        </section>
+        <section class="card">
+          <div class="card-head"><h3>History</h3></div>
+          <div class="txlist">
+            <div class="txrow"><span class="txside buy">BUY</span><span>☁️ <b>15 × CLD9</b> @ $74.81</span><span class="muted small hide-sm">Day 9 · 11:00</span><span class="num r muted">−$1,122.15</span></div>
+            <div class="txrow"><span class="txside buy">BUY</span><span>🎮 <b>10 × PIXL</b> @ $62.08</span><span class="muted small hide-sm">Day 7 · 13:00</span><span class="num r muted">−$620.80</span></div>
+            <div class="txrow"><span class="txside buy">BUY</span><span>🌱 <b>60 × GRID</b> @ $30.54</span><span class="muted small hide-sm">Day 5 · 12:30</span><span class="num r muted">−$1,832.40</span></div>
+            <div class="txrow"><span class="txside sell">SELL</span><span>⚡ <b>80 × RCKT</b> @ $14.18</span><span class="muted small hide-sm">Day 4 · 13:30</span><span class="num r down">−$16.80</span></div>
+            <div class="txrow"><span class="txside buy">BUY</span><span>🐶 <b>50 × PETS</b> @ $28.53</span><span class="muted small hide-sm">Day 2 · 15:30</span><span class="num r muted">−$1,426.50</span></div>
+            <div class="txrow"><span class="txside buy">BUY</span><span>⚡ <b>80 × RCKT</b> @ $14.39</span><span class="muted small hide-sm">Day 1 · 16:00</span><span class="num r muted">−$1,151.20</span></div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <nav class="tabbar">
+      <a href="index.html" class=""><span>🏠</span>Home</a>
+        <a href="market.html" class=""><span>📊</span>Market</a>
+        <a href="portfolio.html" class="active"><span>💼</span>Portfolio</a>
+        <a href="leagues.html" class=""><span>🏆</span>Leagues</a>
+        <a href="learn.html" class=""><span>🎓</span>Learn</a>
+    </nav>
+  </div>
+</body>
+</html>

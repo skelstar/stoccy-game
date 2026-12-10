@@ -1,37 +1,26 @@
-# Stoccy: frontend prototype
+# Stoccy: static mockup
 
-A clickable, throwaway mock of the browser UI described in [../.ai/plan.md](../.ai/plan.md). It has no backend, no build step and no dependencies.
+Static HTML screens showing how the browser UI from [../.ai/plan.md](../.ai/plan.md) might look. They use plain links between pages and fixed sample data. There is no JavaScript and no working logic.
 
-**Run it:** open `index.html` in a browser. You can also serve the folder (`npx serve .mock`) and open it on a phone or tablet.
+**View it:** open `index.html` in a browser and click around.
 
-## What's in it
+## Pages
 
-| Section | Shows |
+| Page | Shows |
 |---|---|
-| Home | Portfolio value and today's chart, league position, today's movers, the news feed with "why did this move?", a market-mood meter and a daily challenge |
-| Market | All 20 companies with sector filters, search, sorting and today's sparklines. Tap a company to open its drawer: chart (today / 5 days / season) with news markers, personality meters, market value, holdings, buy/sell, and company news |
-| Portfolio | Stats, season value chart, allocation by sector (diversification nudge), holdings, trade history |
-| Leagues | Season progress, invite code, leaderboard ranked by % return, past seasons, achievements |
-| Learn | The 7 Market Academy lessons with a one-question quiz each, and a searchable glossary |
+| `index.html` | **Home:** portfolio value and today's chart, league position, today's movers, the news feed, market mood, daily challenge |
+| `market.html` | **Market:** all 20 companies with sector filters, today's sparkline, price and change |
+| `company.html` | **Company:** PixelForge as the example. Season chart with news markers, holdings, personality ratings, news, and the buy/sell panel |
+| `portfolio.html` | **Portfolio:** stats, season value chart, allocation by sector, holdings, trade history |
+| `leagues.html` | **Leagues:** season progress, invite code, leaderboard by % return, past seasons, achievements |
+| `learn.html` | **Learn:** Market Academy lessons and the glossary |
+| `lesson.html` | **Lesson:** one example lesson with its quiz in the answered state |
 
-Other things you can try:
+## Notes
 
-- **Two separate portfolios.** Use the *My Portfolio / League* switch. Trades go into whichever one is selected; the drawer also has a "Trading in" picker.
-- **A live market.** One simulated 30-minute price update happens every 12 seconds. Random breaking news sometimes arrives and moves specific companies.
-- **Learning on demand.** Any dotted word opens a plain-English explanation.
-- **Game layer.** Trades, lessons and challenges award XP and unlock achievements.
-- **Responsive.** Wide screens get a sidebar; below 900px it switches to a bottom tab bar.
-
-## Not real
-
-- **Prices.** They are a seeded random walk plus scripted news shocks (`SCRIPTED_EVENTS` in `data.js`), built so the screens have something to show. This is **not** the market model from the game design spec.
-- **Other players.** League rivals' returns are made up.
-- **State.** Nothing is saved; refreshing resets it.
-- **Unbuilt features.** Join/create league and the profile button only show a toast.
-
-## Files
-
-- `index.html`: the app shell (sidebar, top bar, mobile tab bar, overlay containers)
-- `styles.css`: the theme and responsive layout
-- `data.js`: companies, sectors, news events, glossary, lessons and league players
-- `app.js`: the simulation, portfolio maths, views and event handling
+- Every company row links to the one example page (`company.html`).
+- Buttons that would need logic (filters, Buy/Sell toggle, Join league) are visual only.
+- Dotted words are glossary terms. Hover one to see its definition, or click it to jump to that entry in the glossary.
+- On news stories, "Why did this move prices?" opens and closes using a native `<details>` element.
+- Below 900px wide, the sidebar becomes a bottom tab bar, as it would on a phone.
+- `styles.css` holds the whole look. Colours are CSS variables at the top of the file.

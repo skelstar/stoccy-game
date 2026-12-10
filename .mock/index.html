@@ -2,58 +2,157 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Stoccy (prototype)</title>
-  <meta name="claude:search" content="A clickable prototype of a kid-friendly stock market game with 20 fictional companies. Browse a live simulated market, buy and sell shares, read news explaining price moves, compare returns on a friends league leaderboard and take short lessons. Dark trading-platform look with game touches like XP, achievements and daily challenges.">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home · Stoccy mockup</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="app">
     <aside class="sidebar">
-      <a class="brand" href="#home" data-nav="home"><span class="brand-mark">📈</span><span>Stoccy</span></a>
-      <nav class="nav side-nav" aria-label="Main">
-        <button data-nav="home"><span>🏠</span>Home</button>
-        <button data-nav="market"><span>📊</span>Market</button>
-        <button data-nav="portfolio"><span>💼</span>Portfolio</button>
-        <button data-nav="leagues"><span>🏆</span>Leagues</button>
-        <button data-nav="learn"><span>🎓</span>Learn</button>
+      <a class="brand" href="index.html"><span class="brand-mark">📈</span><span>Stoccy</span></a>
+      <nav class="side-nav">
+        <a href="index.html" class="active"><span>🏠</span>Home</a>
+        <a href="market.html" class=""><span>📊</span>Market</a>
+        <a href="portfolio.html" class=""><span>💼</span>Portfolio</a>
+        <a href="leagues.html" class=""><span>🏆</span>Leagues</a>
+        <a href="learn.html" class=""><span>🎓</span>Learn</a>
       </nav>
       <div class="side-card">
         <b>🎓 Market Academy</b>
         <p>Learn why prices move in 2-minute lessons.</p>
-        <button class="btn tiny primary" data-nav="learn">Start a lesson</button>
+        <a class="btn tiny primary" href="lesson.html">Start a lesson</a>
       </div>
-      <div class="proto-note">Prototype · mock data · no backend</div>
+      <div class="proto-note">Static mockup · sample data</div>
     </aside>
-
     <div class="main">
       <header class="topbar">
-        <a class="brand mobile-only" href="#home" data-nav="home"><span class="brand-mark">📈</span><span>Stoccy</span></a>
-        <div class="mkt-status"><span id="mkt"></span><span class="countdown muted" id="countdown"></span></div>
+        <a class="brand mobile-only" href="index.html"><span class="brand-mark">📈</span><span>Stoccy</span></a>
+        <div class="mkt-status"><span class="mkt"><span class="dot"></span><b>Market open</b><span class="muted">Day 9 · 13:30</span></span><span class="countdown muted">Next price update at 14:00</span></div>
         <div class="spacer"></div>
-        <div class="xp" id="xp"></div>
-        <button class="avatar-btn" data-toast="👤 Profile &amp; settings (not built yet)" aria-label="Profile">🚀</button>
+        <div class="xp"><span class="lv">Lv 3</span><span class="xp-text"><b>Trader</b><span class="xpbar"><i style="width:27%"></i></span></span></div>
+        <span class="avatar-btn" title="Profile">🚀</span>
       </header>
-      <main id="view"></main>
-    </div>
+      <main class="view">
 
-    <nav class="nav tabbar" aria-label="Main">
-      <button data-nav="home"><span>🏠</span>Home</button>
-      <button data-nav="market"><span>📊</span>Market</button>
-      <button data-nav="portfolio"><span>💼</span>Portfolio</button>
-      <button data-nav="leagues"><span>🏆</span>Leagues</button>
-      <button data-nav="learn"><span>🎓</span>Learn</button>
+        <div class="page-head">
+          <div><h1>Good afternoon, Alex 👋</h1><p class="muted">Season day 9 of 14 · 2 news stories today</p></div>
+          <div class="seg"><a class="on" href="#">💼 My Portfolio</a><a class="" href="portfolio.html">🏆 League</a></div>
+        </div>
+        <div class="grid home">
+          <section class="card hero">
+            <div class="hero-top">
+              <div>
+                <div class="label">My Portfolio value</div>
+                <div class="hero-value num">$10,175.60</div>
+                <div class="hero-sub"><span class="pill down">▼ −$70.50 (−0.69%) today</span><span class="muted">Total <a class="term" href="learn.html#g-return" title="How much your money grew or shrank, as a percentage. Leagues are ranked by return.">Return</a>: <b class="up">+1.76%</b></span></div>
+              </div>
+              <div class="hero-split">
+                <div><span class="label"><a class="term" href="learn.html#g-cash" title="Money not yet invested in shares. You need cash to buy.">Cash</a></span><b class="num">$2,038.05</b></div>
+                <div><span class="label">In shares</span><b class="num">$8,137.55</b></div>
+              </div>
+            </div>
+            <div class="chart"><svg viewBox="0 0 600 220" preserveAspectRatio="none"><defs><linearGradient id="c542850271" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5c7a" stop-opacity=".28"/><stop offset="1" stop-color="#ff5c7a" stop-opacity="0"/></linearGradient></defs><line x1="0" x2="600" y1="20.0" y2="20.0" class="baseline" vector-effect="non-scaling-stroke"/><path d="M0.0 20.0L66.7 131.7L133.3 62.4L200.0 116.9L266.7 186.7L333.3 155.0L400.0 161.6L466.7 208.0L533.3 171.9L600.0 133.4L600 220L0 220Z" fill="url(#c542850271)"/><path d="M0.0 20.0L66.7 131.7L133.3 62.4L200.0 116.9L266.7 186.7L333.3 155.0L400.0 161.6L466.7 208.0L533.3 171.9L600.0 133.4" fill="none" stroke="#ff5c7a" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg><div class="chart-axis"><span>Day 8 · 17:00</span><span>Day 9 · 13:30</span></div></div>
+            <div class="hero-actions"><a class="btn primary" href="market.html">Browse the market</a><a class="btn ghost" href="portfolio.html">See holdings</a></div>
+          </section>
+
+          <section class="card league-card">
+            <div class="card-head"><h3>🏆 Friday Friends</h3><a class="link" href="leagues.html">Leaderboard →</a></div>
+            <div class="place"><span class="place-num">2<sup>nd</sup></span><span class="muted">of 6 players</span></div>
+            <p class="small">You're <b>0.1%</b> behind 🦊 Leo. 5 days left to catch up!</p>
+            <div class="mini-board"><div class="mini-row"><span>1</span><span>🦊 Leo</span><span class="num up">+8.40%</span></div><div class="mini-row you"><span>2</span><span>🚀 Alex</span><span class="num up">+8.30%</span></div><div class="mini-row"><span>3</span><span>🐼 Maya</span><span class="num up">+5.10%</span></div><div class="mini-row"><span>4</span><span>🧔 Dad</span><span class="num up">+2.30%</span></div></div>
+            <div class="season-bar"><div style="width:64%"></div></div>
+            <div class="small muted">Day 9 of 14</div>
+          </section>
+
+          <section class="card movers-card">
+            <div class="card-head"><h3>Today's movers</h3><a class="link" href="market.html">All 20 →</a></div>
+            <div class="label up">▲ Rising</div><a class="mover" href="company.html"><span class="logo sm" style="--c:#f97316">🎬</span><span class="mover-name"><b>TOON</b><small>ToonWorks</small></span><span class="num up">+6.98%</span></a><a class="mover" href="company.html"><span class="logo sm" style="--c:#a855f7">🦸</span><span class="mover-name"><b>HERO</b><small>HeroCollect</small></span><span class="num up">+6.66%</span></a><a class="mover" href="company.html"><span class="logo sm" style="--c:#38bdf8">☁️</span><span class="mover-name"><b>CLD9</b><small>CloudNine</small></span><span class="num up">+6.60%</span></a>
+            <div class="label down" style="margin-top:12px">▼ Falling</div><a class="mover" href="company.html"><span class="logo sm" style="--c:#94a3b8">🤖</span><span class="mover-name"><b>ROBO</b><small>RoboCore</small></span><span class="num down">−6.47%</span></a><a class="mover" href="company.html"><span class="logo sm" style="--c:#ec4899">🍭</span><span class="mover-name"><b>SWET</b><small>SweetTooth</small></span><span class="num down">−4.56%</span></a><a class="mover" href="company.html"><span class="logo sm" style="--c:#6366f1">🎮</span><span class="mover-name"><b>PIXL</b><small>PixelForge</small></span><span class="num down">−4.49%</span></a>
+          </section>
+
+          <section class="card news-card">
+            <div class="card-head"><h3>📰 Market news</h3><span class="muted small hide-sm">Tap a story to see why prices moved</span></div>
+            <div class="news-list">
+          <details class="news live" open>
+            <summary>
+              <div class="news-meta"><span>Day 9 · 12:30</span><span class="badge-live">BREAKING</span></div>
+              <h4>Sugar prices rise, so sweets cost more to make</h4>
+              <div class="chips"><a class="chip down" href="company.html">🍭 SWET ▼4%</a></div>
+              <span class="why-btn">Why did this move prices?</span>
+            </summary>
+            <p class="why">💡 If SweetTooth raises prices, people may buy fewer sweets. If it does not, it makes less profit on each one.</p>
+          </details>
+          <details class="news">
+            <summary>
+              <div class="news-meta"><span>Day 9 · 10:30</span></div>
+              <h4>CloudNine wins a 5-year contract with MegaMart</h4>
+              <div class="chips"><a class="chip up" href="company.html">☁️ CLD9 ▲5%</a></div>
+              <span class="why-btn">Why did this move prices?</span>
+            </summary>
+            <p class="why">💡 A long contract means years of guaranteed income. Investors love predictable money.</p>
+          </details>
+          <details class="news">
+            <summary>
+              <div class="news-meta"><span>Day 8 · 15:30</span></div>
+              <h4>SpeedyShip delivery drivers go on strike</h4>
+              <div class="chips"><a class="chip down" href="company.html">📦 SHIP ▼5%</a></div>
+              <span class="why-btn">Why did this move prices?</span>
+            </summary>
+            <p class="why">💡 Without drivers, parcels do not move, and customers may switch to other delivery companies.</p>
+          </details>
+          <details class="news">
+            <summary>
+              <div class="news-meta"><span>Day 8 · 11:30</span></div>
+              <h4>PanelPop's new 'Moon Knights' series sells out and HeroCollect lands the toy licence</h4>
+              <div class="chips"><a class="chip up" href="company.html">📚 PNLP ▲6%</a><a class="chip up" href="company.html">🦸 HERO ▲4%</a></div>
+              <span class="why-btn">Why did this move prices?</span>
+            </summary>
+            <p class="why">💡 One hit helped two companies: PanelPop sells the comics, and HeroCollect sells the figures.</p>
+          </details>
+          <details class="news">
+            <summary>
+              <div class="news-meta"><span>Day 7 · 13:00</span></div>
+              <h4>RocketFuel energy drink goes viral on a video app</h4>
+              <div class="chips"><a class="chip up" href="company.html">⚡ RCKT ▲8%</a></div>
+              <span class="why-btn">Why did this move prices?</span>
+            </summary>
+            <p class="why">💡 Lots of free publicity could mean big sales. But viral trends can fade, so it is a risky jump.</p>
+          </details>
+          <details class="news">
+            <summary>
+              <div class="news-meta"><span>Day 7 · 9:00</span></div>
+              <h4>Economy grows faster than expected</h4>
+              <div class="chips"><span class="chip up">🌍 Whole market ▲2%</span></div>
+              <span class="why-btn">Why did this move prices?</span>
+            </summary>
+            <p class="why">💡 When people have more money, companies sell more. Most shares rose together. That is a market-wide event.</p>
+          </details>
+            </div>
+          </section>
+
+          <section class="card mood-card">
+            <div class="card-head"><h3><a class="term" href="learn.html#g-sentiment" title="How investors feel overall: excited, nervous or calm. Moods move prices too.">Market mood</a></h3></div>
+            <div class="mood"><span class="mood-emoji">🙂</span><div><b>Optimistic</b><div class="muted small">Average move today +0.24%</div></div></div>
+            <div class="mood-bar"><span style="left:56%"></span></div>
+            <div class="mood-ends small muted"><span><a class="term" href="learn.html#g-bear" title="A time when prices are mostly falling. 🐻">🐻 Bear</a></span><span><a class="term" href="learn.html#g-bull" title="A time when prices are mostly going up. 🐂">Bull 🐂</a></span></div>
+          </section>
+
+          <section class="card challenge-card">
+            <div class="card-head"><h3>🎯 Daily challenge</h3><span class="xp-chip">+50 XP</span></div>
+            <p><b>Spread it out:</b> own shares in 3 different <a class="term" href="learn.html#g-sector" title="A group of similar companies, like Retail & Food.">sectors</a>.</p>
+            <div class="progress"><div style="width:100%"></div></div>
+            <div class="row-between small"><span class="muted">3 / 3 sectors</span><a class="btn tiny primary" href="#">Claim</a></div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <nav class="tabbar">
+      <a href="index.html" class="active"><span>🏠</span>Home</a>
+        <a href="market.html" class=""><span>📊</span>Market</a>
+        <a href="portfolio.html" class=""><span>💼</span>Portfolio</a>
+        <a href="leagues.html" class=""><span>🏆</span>Leagues</a>
+        <a href="learn.html" class=""><span>🎓</span>Learn</a>
     </nav>
   </div>
-
-  <div id="scrim"></div>
-  <aside id="drawer" aria-label="Company details"></aside>
-  <div id="modal" role="dialog" aria-modal="true"></div>
-  <div id="popover" role="tooltip"></div>
-  <div id="toasts" aria-live="polite"></div>
-
-  <script src="data.js"></script>
-  <script src="app.js"></script>
 </body>
 </html>
