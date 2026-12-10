@@ -44,10 +44,10 @@
               <div>
                 <div class="label">My Portfolio value</div>
                 <div class="hero-value num">$10,175.60</div>
-                <div class="hero-sub"><span class="pill down">▼ −$70.50 (−0.69%) today</span><span class="muted">Total <a class="term" href="learn.html#g-return" title="How much your money grew or shrank, as a percentage. Leagues are ranked by return.">Return</a>: <b class="up">+1.76%</b></span></div>
+                <div class="hero-sub"><span class="pill down">▼ −$70.50 (−0.69%) today</span><span class="muted">Total <button class="term" popovertarget="def-return">Return</button>: <b class="up">+1.76%</b></span></div>
               </div>
               <div class="hero-split">
-                <div><span class="label"><a class="term" href="learn.html#g-cash" title="Money not yet invested in shares. You need cash to buy.">Cash</a></span><b class="num">$2,038.05</b></div>
+                <div><span class="label"><button class="term" popovertarget="def-cash">Cash</button></span><b class="num">$2,038.05</b></div>
                 <div><span class="label">In shares</span><b class="num">$8,137.55</b></div>
               </div>
             </div>
@@ -131,15 +131,15 @@
           </section>
 
           <section class="card mood-card">
-            <div class="card-head"><h3><a class="term" href="learn.html#g-sentiment" title="How investors feel overall: excited, nervous or calm. Moods move prices too.">Market mood</a></h3></div>
+            <div class="card-head"><h3><button class="term" popovertarget="def-sentiment">Market mood</button></h3></div>
             <div class="mood"><span class="mood-emoji">🙂</span><div><b>Optimistic</b><div class="muted small">Average move today +0.24%</div></div></div>
             <div class="mood-bar"><span style="left:56%"></span></div>
-            <div class="mood-ends small muted"><span><a class="term" href="learn.html#g-bear" title="A time when prices are mostly falling. 🐻">🐻 Bear</a></span><span><a class="term" href="learn.html#g-bull" title="A time when prices are mostly going up. 🐂">Bull 🐂</a></span></div>
+            <div class="mood-ends small muted"><span><button class="term" popovertarget="def-bear">🐻 Bear</button></span><span><button class="term" popovertarget="def-bull">Bull 🐂</button></span></div>
           </section>
 
           <section class="card challenge-card">
             <div class="card-head"><h3>🎯 Daily challenge</h3><span class="xp-chip">+50 XP</span></div>
-            <p><b>Spread it out:</b> own shares in 3 different <a class="term" href="learn.html#g-sector" title="A group of similar companies, like Retail & Food.">sectors</a>.</p>
+            <p><b>Spread it out:</b> own shares in 3 different <button class="term" popovertarget="def-sector">sectors</button>.</p>
             <div class="progress"><div style="width:100%"></div></div>
             <div class="row-between small"><span class="muted">3 / 3 sectors</span><a class="btn tiny primary" href="#">Claim</a></div>
           </section>
@@ -154,5 +154,11 @@
         <a href="learn.html" class=""><span>🎓</span>Learn</a>
     </nav>
   </div>
+<div class="sheet" id="def-return" popover><div class="sheet-grip"></div><div class="label">Glossary</div><h3>Return</h3><p>How much your money grew or shrank, as a percentage. Leagues are ranked by return.</p><div class="sheet-actions"><a class="btn ghost" href="learn.html#g-return">More in Learn</a><button class="btn primary" popovertarget="def-return" popovertargetaction="hide">Got it</button></div></div>
+  <div class="sheet" id="def-cash" popover><div class="sheet-grip"></div><div class="label">Glossary</div><h3>Cash</h3><p>Money not yet invested in shares. You need cash to buy.</p><div class="sheet-actions"><a class="btn ghost" href="learn.html#g-cash">More in Learn</a><button class="btn primary" popovertarget="def-cash" popovertargetaction="hide">Got it</button></div></div>
+  <div class="sheet" id="def-sentiment" popover><div class="sheet-grip"></div><div class="label">Glossary</div><h3>Market mood</h3><p>How investors feel overall: excited, nervous or calm. Moods move prices too.</p><div class="sheet-actions"><a class="btn ghost" href="learn.html#g-sentiment">More in Learn</a><button class="btn primary" popovertarget="def-sentiment" popovertargetaction="hide">Got it</button></div></div>
+  <div class="sheet" id="def-bear" popover><div class="sheet-grip"></div><div class="label">Glossary</div><h3>Bear market</h3><p>A time when prices are mostly falling. 🐻</p><div class="sheet-actions"><a class="btn ghost" href="learn.html#g-bear">More in Learn</a><button class="btn primary" popovertarget="def-bear" popovertargetaction="hide">Got it</button></div></div>
+  <div class="sheet" id="def-bull" popover><div class="sheet-grip"></div><div class="label">Glossary</div><h3>Bull market</h3><p>A time when prices are mostly going up. 🐂</p><div class="sheet-actions"><a class="btn ghost" href="learn.html#g-bull">More in Learn</a><button class="btn primary" popovertarget="def-bull" popovertargetaction="hide">Got it</button></div></div>
+  <div class="sheet" id="def-sector" popover><div class="sheet-grip"></div><div class="label">Glossary</div><h3>Sector</h3><p>A group of similar companies, like Retail & Food.</p><div class="sheet-actions"><a class="btn ghost" href="learn.html#g-sector">More in Learn</a><button class="btn primary" popovertarget="def-sector" popovertargetaction="hide">Got it</button></div></div>
 </body>
 </html>

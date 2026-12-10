@@ -20,7 +20,16 @@ Static HTML screens showing how the browser UI from [../.ai/plan.md](../.ai/plan
 
 - Every company row links to the one example page (`company.html`).
 - Buttons that would need logic (filters, Buy/Sell toggle, Join league) are visual only.
-- Dotted words are glossary terms. Hover one to see its definition, or click it to jump to that entry in the glossary.
+- Dotted words are glossary terms. Tapping one opens a bottom sheet with the definition. Tapping a 📰 marker on the PixelForge chart opens that news story. Both use the native HTML `popover` attribute, so there's still no JavaScript.
 - On news stories, "Why did this move prices?" opens and closes using a native `<details>` element.
-- Below 900px wide, the sidebar becomes a bottom tab bar, as it would on a phone.
+
+## Touch / iPad
+
+The game will mostly be played on iPads, so the mockup is designed for touch first:
+
+- Tap targets are at least 44px: nav, buttons, filter chips, segment controls, table rows and the quantity stepper.
+- Nothing depends on hover. Hover effects only apply on devices with a real pointer (`@media (hover: hover)`), and every tappable item has a pressed state.
+- On iPad landscape (about 1180px wide) you get the sidebar layout. On iPad portrait (about 820px) and on phones you get a bottom tab bar.
+- When the company page is a single column, a sticky Buy/Sell bar keeps trading within thumb reach.
+- Search inputs use a 16px font so iOS doesn't zoom in. Taps have no double-tap delay. The sector filter chips scroll sideways rather than wrapping.
 - `styles.css` holds the whole look. Colours are CSS variables at the top of the file.
