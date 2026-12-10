@@ -22,6 +22,7 @@ Static HTML screens showing how the browser UI from [../.ai/plan.md](../.ai/plan
 - Buttons that would need logic (filters, Buy/Sell toggle, Join league) are visual only.
 - Dotted words are glossary terms. Tapping one opens a bottom sheet with the definition. Tapping a 📰 marker on the PixelForge chart opens that news story. Both use the native HTML `popover` attribute, so there's still no JavaScript.
 - On news stories, "Why did this move prices?" opens and closes using a native `<details>` element.
+- `styles.css` holds the whole look. Colours are CSS variables at the top of the file.
 
 ## Touch / iPad
 
@@ -32,4 +33,13 @@ The game will mostly be played on iPads, so the mockup is designed for touch fir
 - On iPad landscape (about 1180px wide) you get the sidebar layout. On iPad portrait (about 820px) and on phones you get a bottom tab bar.
 - When the company page is a single column, a sticky Buy/Sell bar keeps trading within thumb reach.
 - Search inputs use a 16px font so iOS doesn't zoom in. Taps have no double-tap delay. The sector filter chips scroll sideways rather than wrapping.
-- `styles.css` holds the whole look. Colours are CSS variables at the top of the file.
+
+## Viewing on a real iPad
+
+Serve the folder from your computer and open it over Wi-Fi:
+
+1. From the repo root, run `npx serve .mock`. This needs Node.js installed.
+2. Find the **Network** address it prints, for example `http://192.168.1.20:3000`.
+3. Make sure the iPad is on the same Wi-Fi, then open that address in Safari.
+
+If the iPad can't connect, check whether Windows Firewall has blocked Node. If it asks, allow access on private networks.
