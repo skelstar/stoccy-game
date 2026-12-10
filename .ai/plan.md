@@ -101,12 +101,24 @@ Each company should have a name, ticker, logo, description, share price, financi
 Each player has a personal portfolio.
 
 - Starts with $10,000.
-- Never resets.
+- Never resets automatically (but see "Fresh start" below).
 - Players buy and sell shares.
 - Portfolio value changes as share prices move.
 - Transaction history is maintained.
 - Dividends can eventually be introduced.
 - Performance is tracked over time.
+
+#### Keeping players in the game after a bad run
+
+A player who loses most of their money must always have a way back. Otherwise they stop playing.
+
+- **Weekly pocket money.** Every player receives a fixed amount of fresh cash each week, provisionally $250. It means nobody stays broke, it rewards coming back each week without needing daily check-ins, and it teaches regular investing.
+- **Fair performance measure.** Because pocket money adds cash over time, personal performance is measured on what the player did with the money they received, not on total value. Otherwise long-standing players would look like the best investors.
+- **Fresh start.** As a last resort, a player can reset their personal portfolio to $10,000, at most once a month. The old run stays in their history ("Portfolio #1: −72%"). They keep XP and achievements and earn a "Comeback" badge. The monthly limit stops players making reckless bets on the assumption that they can simply reset.
+- **No automatic rescue cash.** The game never tops players up when they get low. That would reward losing.
+- **Things to do without money.** XP, lessons, achievements and daily challenges keep a low-cash player engaged. A possible prediction mini-game ("Will PIXL be up or down tomorrow?") would earn XP without needing cash.
+
+League portfolios do not get pocket money or fresh starts. The 14-day season is their reset.
 
 ### B. Competitive seasons
 
@@ -161,6 +173,8 @@ Keep trading simple:
 - No leverage.
 - No complicated order types.
 - A flat broker fee on every trade (see below).
+- No company bankruptcies for now. Shares can fall a long way but never to zero. This may be revisited later as a rare, well-signposted event.
+- A gentle warning when a single company makes up more than half of a portfolio.
 
 ### Fees, brokers and funds
 
@@ -256,7 +270,27 @@ An optional section with short lessons:
 6. Why do markets sometimes crash?
 7. What makes a company valuable?
 
-An eventual AI-powered explanation feature would be useful, allowing players to ask questions about actual events in the game.
+### Financial advisor
+
+Each player has a financial advisor: a character who is always there, watching their portfolio and giving advice. It suits this game well. News is generated from the simulation, so the game always knows the real reason a price moved, and the advisor explains facts rather than guessing.
+
+It is built in two layers:
+
+1. **Rule-based advisor (first release).** No AI. The game watches for situations, and the advisor comments with lines written in its own personality. For example:
+   - One company makes up more than half the portfolio.
+   - The player has paid a lot in fees.
+   - Overnight news hit a company they own.
+   - They are behind the market index.
+   - Cash has been sitting idle for days.
+
+   It is cheap, predictable and safe for children.
+2. **AI advisor (later).** A language model receives the player's portfolio, recent news and the simulation's real causes, and turns them into natural explanations. It can also answer follow-up questions such as "Why did my portfolio drop today?". The rule layer still decides *when* the advisor speaks; the AI decides *how* it says it. This replaces the earlier idea of a separate AI-powered explanation feature.
+
+Design rules for both layers:
+- **It never tells players what to buy or sell.** It explains, warns and asks questions. Tips would play the game for the player and flatten league competition. A good advisor makes the player think.
+- **Tappable questions before free text.** Start with fixed questions ("Why did this move?", "Am I too risky?", "How am I doing vs the market?"), in line with the no-open-chat rule. If free-text questions come later, the AI must stay strictly on the game, with filtering of what goes in and out, and must never collect personal information.
+- **It only talks about this game's fictional companies and events,** never real-world financial advice.
+- **Running costs** of the AI layer must be considered when choosing the technology in Phase 3.
 
 ## 10. Proposed interface
 
@@ -283,17 +317,18 @@ The first playable version should include:
 - Buying and selling, with a flat broker fee per trade.
 - The "Stoccy 20" market index as a benchmark on charts and leaderboards.
 - Individual user accounts.
-- Persistent portfolios.
+- Persistent portfolios, with weekly pocket money and a monthly fresh-start option.
 - Private multiplayer leagues.
 - 14-day competitions.
 - News and market events.
 - Basic company financials.
 - Contextual glossary.
+- Rule-based financial advisor.
 
 Features to defer:
 - Dividends.
 - Advanced financial analysis.
-- AI-powered explanations.
+- AI-powered advisor (natural-language explanations and questions).
 - IPOs and company takeovers.
 - Advanced trading mechanisms.
 - More elaborate achievements.
