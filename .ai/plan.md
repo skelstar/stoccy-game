@@ -30,7 +30,9 @@ These decisions have already been made:
 | Starting capital | $10,000 |
 | Competition duration | Initially 14-day seasons |
 | Real money | None; entirely virtual currency |
-| Platform | Browser-based, responsive for desktop, tablet and mobile |
+| Platform | Browser-based, responsive for desktop, tablet and mobile; touch-first, primarily played on iPads |
+| Trading costs | Flat broker fee per trade from the first release |
+| Benchmark | A market index ("Stoccy 20") that players can compare themselves against |
 
 ## 3. Design philosophy
 
@@ -114,8 +116,9 @@ Players can participate in private leagues.
 - Everyone starts with $10,000.
 - Everyone experiences the same market.
 - Each player has a separate competition portfolio.
-- Performance is measured by percentage return.
+- Performance is measured by percentage return, after fees.
 - Leaderboards show rankings.
+- The market index appears on every leaderboard as a computer-controlled benchmark ("Did you beat the market?").
 - Completed seasons are retained in player history.
 
 Persistent portfolios and competition portfolios must be separate.
@@ -157,7 +160,27 @@ Keep trading simple:
 - No short selling.
 - No leverage.
 - No complicated order types.
-- Initially no transaction fees.
+- A flat broker fee on every trade (see below).
+
+### Fees, brokers and funds
+
+**Broker fee.** Every buy and sell costs a flat fee, provisionally $10. The exact amount will be set in playtesting. Fees exist from the first release because:
+- Without them, the best strategy with 30-minute price updates is to chase every news spike. That rewards whoever checks the game most often, which goes against design principle 8.
+- They make holding a real decision: is this news worth a fee to act on?
+- Adding them later would change the rules for existing portfolios and league results.
+
+A flat fee is easier for children to understand than a percentage, and it naturally teaches that very small trades are wasteful. The trade preview always shows the fee and the total. League returns are calculated after fees.
+
+**Broker.** The broker is the explanation for the fee, not a game mechanic: the broker places your trade and charges for doing so. It appears in the glossary, and possibly as a friendly character who explains the fee on a player's first trade. Choosing between brokers with different fees is deferred.
+
+**Market index.** The "Stoccy 20" is a weighted average of all 20 company prices. It is shown on charts and as a computer-controlled entry on league leaderboards. It teaches the most important lesson in investing (most people don't beat the market) and costs little to build.
+
+**Funds (later).** An index fund and sector funds that players can buy, each with a small management fee. They teach diversification, the difference between funds that pick shares and funds that follow the index, and how fees eat into returns. Computer-run fund managers with personalities could later join leagues as opponents.
+
+**Player-run funds (future idea).** A player acts as a fund manager: they launch a fund, other players invest some of their cash, the manager trades it, and takes a fee. This needs a much larger player base than a few small leagues. It also needs safeguards suitable for children:
+- Managers can never withdraw investors' money, only the stated fee.
+- It must not encourage pressuring friends to invest.
+- Its effect on league fairness must be thought through.
 
 ## 7. News and events
 
@@ -216,6 +239,8 @@ Examples:
 - Volatility
 - Market capitalisation
 - IPO
+- Broker and fee
+- Index
 
 Explanations should use straightforward language appropriate for an 11-year-old.
 
@@ -255,7 +280,8 @@ The first playable version should include:
 - Company profiles and visual identities.
 - Shared market simulation.
 - Periodic share-price movements.
-- Buying and selling.
+- Buying and selling, with a flat broker fee per trade.
+- The "Stoccy 20" market index as a benchmark on charts and leaderboards.
 - Individual user accounts.
 - Persistent portfolios.
 - Private multiplayer leagues.
@@ -271,6 +297,9 @@ Features to defer:
 - IPOs and company takeovers.
 - Advanced trading mechanisms.
 - More elaborate achievements.
+- Choosing between brokers with different fees.
+- Index and sector funds that players can buy, and computer-run fund managers.
+- Player-run funds (needs a larger player base and child-safety safeguards).
 
 ## 12. Development roadmap
 
